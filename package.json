@@ -1,0 +1,14 @@
+{
+  "name": "postman-api-testing",
+  "version": "1.0.0",
+  "description": "Postman REST API test suite for Restful Booker, run with Newman. By Md. Motiur Rahman Lipu",
+  "scripts": {
+    "test": "newman run collections/restful-booker.postman_collection.json -e environments/restful-booker.postman_environment.json -r cli,htmlextra,junit --reporter-htmlextra-export reports/api-test-report.html --reporter-htmlextra-title \"Restful Booker API Test Report\" --reporter-junit-export reports/junit.xml"
+  },
+  "author": "Md. Motiur Rahman Lipu",
+  "license": "MIT",
+  "devDependencies": {
+    "newman": "^6.2.1",
+    "newman-reporter-htmlextra": "^1.23.1"
+  }
+}
